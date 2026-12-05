@@ -1,0 +1,6 @@
+# PLACEHOLDER: replace https://YOUR-SITE-URL.example with your real site address once the website is published.
+# Run: python set-site-url.py https://your-real-site
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-SITE-URL.example/sitemap.xml
