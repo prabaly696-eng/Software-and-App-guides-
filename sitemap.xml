@@ -1,20 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!--
-  PLACEHOLDER: every https://YOUR-SITE-URL.example address below must be replaced with your real site address
-  (no trailing slash) once the website is published. Run: python set-site-url.py https://your-real-site
--->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-SITE-URL.example/</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/about.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/contact.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/privacy.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/terms.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/app-keeps-crashing-checklist.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/update-apps-iphone-android.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/free-up-storage-phone.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/manage-app-permissions.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/set-up-two-step-verification.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/clear-browser-cache-cookies.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/uninstall-programs-windows-mac.html</loc></url>
-  <url><loc>https://YOUR-SITE-URL.example/back-up-important-files.html</loc></url>
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/about.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/contact.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/privacy.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/terms.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/app-keeps-crashing-checklist.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/update-apps-iphone-android.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/free-up-storage-phone.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/manage-app-permissions.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/set-up-two-step-verification.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/clear-browser-cache-cookies.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/uninstall-programs-windows-mac.html</loc></url>
+  <url><loc>https://prabaly696-eng.github.io/Software-and-App-guides-/back-up-important-files.html</loc></url>
 </urlset>
